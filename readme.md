@@ -1,4 +1,4 @@
-#Sistema de Controle Financeiro
+# Sistema de Controle Financeiro
 
 Projeto desenvolvido em Python para cadastrar e gerenciar receitas e despesas pessoais.
 
